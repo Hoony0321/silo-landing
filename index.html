@@ -8,6 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zp6mbrbaru");
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -208,6 +216,7 @@ fieldset.opt-group legend{float:left;width:100%}
 .checks li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' fill='none' stroke='%231D56D6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
 .flow4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .biz{display:grid;gap:4px;font-size:13px;text-align:right}
+.biz .notice{font-size:12px;opacity:.7;max-width:520px;margin-left:auto}
 .spec-wrap{max-width:880px;margin:48px auto 0;overflow-x:auto}
 .spec{width:100%;border-collapse:collapse;font-size:15px}
 .spec caption{text-align:left;font-weight:700;font-size:17px;padding-bottom:12px}
@@ -236,6 +245,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
   .flow4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .summary{position:static}
   .biz{text-align:left}
+  .biz .notice{margin-left:0}
   section{padding-block:72px}
 }
 @media (max-width:520px){
@@ -581,6 +591,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
     <div class="biz">
       <p>주소 경기도 수원시 영통구 광교중앙로 338, 광교우미뉴브 지식산업센터 A동 608호</p>
       <p>전화 010-6778-7730 · 이메일 eogns0321@gmail.com</p>
+      <p class="notice">사이트 개선을 위해 방문 분석 도구(Microsoft Clarity, Google 태그)로 페이지 이용 방식을 익명으로 수집합니다. 주문서에 입력한 내용은 수집하지 않습니다.</p>
     </div>
   </div>
 </footer>
